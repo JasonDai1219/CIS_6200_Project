@@ -34,7 +34,15 @@ Cell numbers count from 0 in the saved notebooks.
 
 ## Figure scripts
 
-Each script in `figures/` makes one report figure. `fig_budget.py`, `fig_pred_dist.py` and `fig_placement.py` read result CSVs (from Drive or the working folder). `fig_rphase.py` and `fig_local_phases.py` contain the numbers copied from the notebook outputs listed above. `fig_hop_lengths.py` regenerates the data and needs no GPU.
+| Report figure | Script | Input |
+|---|---|---|
+| Figure 1: hops reached under a fixed budget | `figures/fig_budget.py` | `results/iso_compute_v3.csv`, `results/iso_vt_K24_result.csv` |
+| Figure 2: attention heatmap of the 4-global-layer model | made inside `notebooks/cis6200_followups.ipynb`, cell 20 | the saved 4-global-layer model |
+| Figure 3: global layers needed under three placements | `figures/fig_placement.py` | `expE_placement_all.csv` |
+| Figure 4: prediction error distribution | `figures/fig_pred_dist.py` | `result1_pred_vs_meas.csv` |
+| Figure 5: hop length distributions | `figures/fig_hop_lengths.py` | none (regenerates the data, no GPU) |
+| Figure 6: hops known after each local layer | `figures/fig_rphase.py` | numbers copied from `cis6200_grid_seeds` cell 31 |
+Scripts that read CSVs look for them in Google Drive or the working folder.
 
 ## Requirements
 
