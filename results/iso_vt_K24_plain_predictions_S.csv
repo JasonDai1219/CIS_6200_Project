@@ -1,0 +1,15 @@
+group,L,W,g,depth,flops,pred_hops,kept,pred_best,pipeline_pick
+S,4,4,1,5,4071424,6,True,False,False
+S,4,8,1,5,4079616,8,True,True,True
+S,4,16,1,5,4096000,8,False,False,False
+S,4,32,1,5,4128768,8,False,False,False
+S,3,4,2,5,6166528,8,True,True,False
+S,3,8,2,5,6172672,8,False,False,False
+S,3,16,2,5,6184960,8,False,False,False
+S,3,32,2,5,6209536,8,False,False,False
+S,2,4,3,5,8261632,8,False,False,False
+S,2,8,3,5,8265728,8,False,False,False
+S,2,16,3,5,8273920,8,False,False,False
+S,2,32,3,5,8290304,8,False,False,False
+S,1,8,4,5,10358784,8,False,False,False
+S,0,0,5,5,12451840,8,True,True,False

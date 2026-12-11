@@ -1,0 +1,13 @@
+L,W,H,pred_g,rule3_ok,rule4_ok,kept,pred_mem,pred_depth,rank_mem,meas_g,meas_mem,meas_depth,diff
+4,4,3,3,True,True,True,98320,7,8,6,196624,10,3
+4,8,4,3,True,True,True,98336,7,10,3,98336,7,0
+4,16,4,3,True,False,False,98368,7,,3,98368,7,0
+4,32,4,3,True,False,False,98432,7,,3,98432,7,0
+6,4,5,3,True,True,True,98328,9,9,3,98328,9,0
+6,8,8,2,True,True,True,65584,8,7,2,65584,8,0
+6,16,12,1,True,True,True,32864,7,3,2,65632,8,1
+6,32,16,1,True,True,True,32960,7,5,1,32960,7,0
+8,4,7,2,True,True,True,65568,10,6,4,131104,12,2
+8,8,12,1,True,True,True,32832,9,2,2,65600,10,1
+8,16,20,1,True,True,True,32896,9,4,2,65664,10,1
+8,32,32,0,True,True,True,256,8,1,0,256,8,0

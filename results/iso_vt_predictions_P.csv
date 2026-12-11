@@ -1,0 +1,6 @@
+L,W,g,flops,pred_hops,kept,pred_best,pipeline_pick
+1,8,1,2887680,1,False,False,False
+7,16,0,2809856,16,True,False,False
+7,32,0,2867200,24,True,True,True
+8,4,0,3162112,7,True,False,False
+8,8,0,3178496,12,True,False,False

@@ -1,29 +1,29 @@
-group,meas_hops,pipeline_pick
-P2,0,False
-P2,3,False
-P2,5,False
-P2,1,False
-P2,19,False
-P2,24,False
-P2,3,False
-P2,16,False
-P2,16,False
-P2,24,False
-P2,0,False
-P2,4,False
-P2,13,True
-P2,24,False
-S,0,False
-S,2,True
-S,4,False
-S,18,False
-S,1,False
-S,8,False
-S,8,False
-S,19,False
-S,4,False
-S,3,False
-S,3,False
-S,5,False
-S,3,False
-S,2,False
+group,L,W,g,depth,flops,pred_hops,kept,pred_best,pipeline_pick,meas_hops,label
+P2,0,0,4,4,2621440,4,True,False,False,0,4G
+P2,1,8,4,5,3018752,8,False,False,False,3,1L W8+4G
+P2,2,32,3,5,2785280,8,False,False,False,5,2L W32+3G
+P2,3,4,3,6,3151872,16,True,False,False,1,3L W4+3G
+P2,3,8,3,6,3158016,16,False,False,False,19,3L W8+3G
+P2,3,16,3,6,3170304,16,False,False,False,24,3L W16+3G
+P2,4,4,2,6,2891776,12,True,False,False,3,4L W4+2G
+P2,4,8,2,6,2899968,16,True,False,False,16,4L W8+2G
+P2,4,16,2,6,2916352,16,False,False,False,16,4L W16+2G
+P2,4,32,2,6,2949120,16,False,False,False,24,4L W32+2G
+P2,6,4,1,7,3026944,10,True,False,False,0,6L W4+1G
+P2,6,8,1,7,3039232,16,True,False,False,4,6L W8+1G
+P2,6,16,1,7,3063808,24,True,True,True,13,6L W16+1G
+P2,6,32,1,7,3112960,24,True,True,False,24,6L W32+1G
+S,4,4,1,5,4071424,6,True,False,False,0,4L W4+1G
+S,4,8,1,5,4079616,8,True,True,True,2,4L W8+1G
+S,4,16,1,5,4096000,8,False,False,False,4,4L W16+1G
+S,4,32,1,5,4128768,8,False,False,False,18,4L W32+1G
+S,3,4,2,5,6166528,8,True,True,False,1,3L W4+2G
+S,3,8,2,5,6172672,8,False,False,False,8,3L W8+2G
+S,3,16,2,5,6184960,8,False,False,False,8,3L W16+2G
+S,3,32,2,5,6209536,8,False,False,False,19,3L W32+2G
+S,2,4,3,5,8261632,8,False,False,False,4,2L W4+3G
+S,2,8,3,5,8265728,8,False,False,False,3,2L W8+3G
+S,2,16,3,5,8273920,8,False,False,False,3,2L W16+3G
+S,2,32,3,5,8290304,8,False,False,False,5,2L W32+3G
+S,1,8,4,5,10358784,8,False,False,False,3,1L W8+4G
+S,0,0,5,5,12451840,8,True,True,False,2,5G

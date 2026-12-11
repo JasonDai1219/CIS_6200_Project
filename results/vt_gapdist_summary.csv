@@ -1,0 +1,7 @@
+config,role,narrow,default,wide
+6L W16 + 1G,more,"(0.446, 0, False)","(0.333, 0, False)","(0.741, 9, False)"
+8L W8 + 1G,more,"(0.301, 0, False)","(0.184, 0, False)","(0.174, 0, False)"
+8L W16 + 1G,more,"(0.892, 14, False)","(0.781, 16, False)","(0.978, 20, False)"
+4L W4 + 3G,"more, W=4","(0.387, 2, False)","(0.392, 4, False)","(0.992, 24, True)"
+8L W4 + 2G,"more, W=4","(0.793, 15, False)","(0.813, 13, False)","(0.836, 18, False)"
+6L W32 + 1G,control,"(0.99, 24, True)","(0.984, 24, True)","(0.958, 24, True)"

@@ -1,0 +1,4 @@
+config,A_learned,A_n_ok,A_acc24,B_learned,B_n_ok,B_acc24
+vt 6L W16 + 1G,False,0,0.079,False,0,0.15
+vt 8L W16 + 1G,False,0,0.088,False,1,0.104
+khop 8L W8 + 1G,False,0,0.253,False,16,0.478

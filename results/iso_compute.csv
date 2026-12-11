@@ -1,0 +1,25 @@
+group,L,W,g,pattern,depth,flops,pred_hops,kept,pipeline_pick,pred_best,meas_hops,max_k_strict,acc_at_32,meas_best
+S: same depth (6 layers),6,4,0,LLLLLL,6,2371584,5,True,False,False,0.0,0.0,0.249684697309417,False
+S: same depth (6 layers),6,8,0,LLLLLL,6,2383872,8,True,False,False,0.0,0.0,0.2514538957399103,False
+S: same depth (6 layers),6,16,0,LLLLLL,6,2408448,12,True,False,False,0.0,0.0,0.261473514573991,False
+S: same depth (6 layers),6,32,0,LLLLLL,6,2457600,16,True,True,True,0.0,0.0,0.4811781810538116,False
+S: same depth (6 layers),5,4,1,LLLLLG,6,4466688,8,True,False,False,8.0,8.0,0.2985215807174888,False
+S: same depth (6 layers),5,8,1,LLLLLG,6,4476928,12,True,False,False,14.0,14.0,0.3889433856502242,False
+S: same depth (6 layers),5,16,1,LLLLLG,6,4497408,16,True,False,True,29.0,29.0,0.8017709501121076,False
+S: same depth (6 layers),5,32,1,LLLLLG,6,4538368,16,False,False,False,32.0,32.0,0.9840071468609866,True
+S: same depth (6 layers),4,4,2,LLLLGG,6,6561792,12,True,False,False,15.0,15.0,0.4020021720852018,False
+S: same depth (6 layers),4,8,2,LLLLGG,6,6569984,16,True,False,True,30.0,30.0,0.8494867572869955,False
+S: same depth (6 layers),4,16,2,LLLLGG,6,6586368,16,False,False,False,32.0,32.0,0.9477911294843048,True
+S: same depth (6 layers),4,32,2,LLLLGG,6,6619136,16,False,False,False,32.0,32.0,0.9924765274663676,True
+S: same depth (6 layers),3,4,3,LLLGGG,6,8656896,16,True,False,True,26.0,26.0,0.7412766255605381,False
+S: same depth (6 layers),3,8,3,LLLGGG,6,8663040,16,False,False,False,32.0,32.0,0.9836392937219732,True
+S: same depth (6 layers),3,16,3,LLLGGG,6,8675328,16,False,False,False,32.0,32.0,0.990094240470852,True
+S: same depth (6 layers),3,32,3,LLLGGG,6,8699904,16,False,False,False,32.0,32.0,0.9918284052690582,True
+S: same depth (6 layers),2,8,4,LLGGGG,6,10756096,16,False,False,False,32.0,32.0,0.9917495795964124,True
+S: same depth (6 layers),1,8,5,LGGGGG,6,12849152,16,False,False,False,32.0,32.0,0.994035524103139,True
+S: same depth (6 layers),0,0,6,GGGGGG,6,14942208,16,True,False,True,32.0,32.0,0.9921787415919282,True
+"P: same FLOPs at N=8192 (8 local layers, W=8)",1,8,1,LG,2,2887680,1,False,False,False,2.0,2.0,0.2977070487668161,True
+"P: same FLOPs at N=8192 (8 local layers, W=8)",7,16,0,LLLLLLL,7,2809856,16,True,False,False,0.0,0.0,0.2661067124439462,False
+"P: same FLOPs at N=8192 (8 local layers, W=8)",7,32,0,LLLLLLL,7,2867200,24,True,True,True,0.0,0.0,0.6738806754484304,False
+"P: same FLOPs at N=8192 (8 local layers, W=8)",8,4,0,LLLLLLLL,8,3162112,7,True,False,False,0.0,0.0,0.2502715106502242,False
+"P: same FLOPs at N=8192 (8 local layers, W=8)",8,8,0,LLLLLLLL,8,3178496,12,True,False,False,0.0,0.0,0.2497460061659192,False

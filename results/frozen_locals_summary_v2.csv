@@ -1,0 +1,4 @@
+config,A2_hops_pos,A2_hops_sym,A_learned,A_n_ok,A2_learned,A2_n_ok,B_learned,B_n_ok
+vt 6L W16 + 1G,12,9,False,0,False,0,False,0
+vt 8L W16 + 1G,15,17,False,0,False,6,False,1
+khop 8L W8 + 1G,10,8,False,0,False,16,False,16

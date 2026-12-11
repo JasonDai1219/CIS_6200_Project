@@ -1,0 +1,9 @@
+W,seed,top,interleaved,bottom,bottom_lower_bound
+8,0,4,4.0,9,True
+16,0,3,6.0,4,True
+32,0,2,4.0,3,True
+64,0,2,1.0,3,True
+8,1,4,6.0,5,True
+16,1,3,6.0,4,True
+32,1,2,5.0,3,True
+64,1,2,,3,True

@@ -1,0 +1,18 @@
+group,L,W,g,depth,flops,pred_hops,kept,pipeline_pick,pred_best,recorded
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",1,8,4,5,3018752,8,False,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",2,32,3,5,2785280,8,False,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",3,4,3,6,3151872,16,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",3,8,3,6,3158016,16,False,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",3,16,3,6,3170304,16,False,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",4,4,2,6,2891776,12,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",4,8,2,6,2899968,16,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",4,16,2,6,2916352,16,False,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",4,32,2,6,2949120,16,False,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",6,4,1,7,3026944,10,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",6,8,1,7,3039232,16,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",6,16,1,7,3063808,24,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",6,32,1,7,3112960,32,True,True,True,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",7,16,0,7,2809856,16,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",7,32,0,7,2867200,24,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",8,4,0,8,3162112,7,True,False,False,2026-11-29T01:51
+"P2: same FLOPs at N=1024 (8 local layers, W=8)",8,8,0,8,3178496,12,True,False,False,2026-11-29T01:51
