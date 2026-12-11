@@ -2,21 +2,12 @@
 
 Code for the CIS 6200 (Emerging Theory of LLMs, UPenn, Fall 2026) final project by Ruizhe Dai.
 
-The project asks how many global (full-attention) layers a model that mixes local and global attention needs to solve a $k$-hop lookup, and whether this can be computed before training. The framework takes $k$, the average hop length $\Delta$, the window $W$ and the number of local layers $L$:
-
-- $r = W / \Delta$
-- local layers: $h_1 = 0$, $h_2 = 1$, then $h_{j+1} = 2h_j$ if $h_j \le r$, else $h_j + r$; $H = h_L$
-- global layers (placed after the local layers): $g = \lceil \log_2(k / H) \rceil$, and $g = 0$ when $H \ge k$
-
-Read the other way, a setup with $L$, $W$, $g$ is estimated to reach $H \cdot 2^g$ hops, which ranks setups under a fixed budget.
-
 ## How to run
 
 All experiments were run in Google Colab (A100 / L4 GPUs) with PyTorch. The notebooks are kept exactly as they were run, with their outputs, so every number in the report can be read directly from the saved outputs without re-running anything.
 
-- `notebooks/cis6200_exp_CDE.ipynb` holds the shared code: data generation (k-hop), the model (pre-LN Transformer, width 128, 4 heads, RoPE, MLP 512, local and global layers), training, the framework's prediction function and the search for the fewest global layers. Every other notebook first loads this notebook's code from Google Drive (cell "载入之前的代码"), so keep all notebooks in the same Drive folder (e.g. `MyDrive/Colab Notebooks`).
-- Results are cached as CSV files in an output folder on Drive (`MyDrive/cis6200_pilot` by default); a notebook skips runs that are already in its CSV. A few of these CSVs are in `results/`.
-- Comments and printed text inside the notebooks are in Chinese. Each notebook starts with a markdown cell describing what it tests and the criterion it uses, written before the experiment was run.
+- `notebooks/cis6200_exp_CDE.ipynb` holds the shared code: data generation (k-hop), the model (pre-LN Transformer, width 128, 4 heads, RoPE, MLP 512, local and global layers), training, the framework's prediction function and the search for the fewest global layers. Every other notebook first loads this notebook's code from Google Drive, so keep all notebooks in the same Drive folder (e.g. `MyDrive/Colab Notebooks`).
+- Results are cached as CSV files in an output folder on Drive (`MyDrive/cis6200_pilot` by default); a notebook skips runs that are already in its CSV. Those CSVs are in `results/`.
 
 ## Where each result in the report comes from
 
