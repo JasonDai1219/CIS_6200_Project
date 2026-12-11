@@ -1,4 +1,4 @@
-# Predicting Global Layers Needed and Ranking Setups in Hybrid Attention Before Training
+# Predicting Global Layers Needed and Ranking Setups in Hybrid Attention Without Training Candidate Models
 
 Code for the CIS 6200 (Emerging Theory of LLMs, UPenn, Fall 2026) final project by Ruizhe Dai.
 
