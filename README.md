@@ -15,8 +15,7 @@ Cell numbers count from 0 in the saved notebooks.
 
 | Report item | Notebook | Cells |
 |---|---|---|
-| Rule-building experiments (window/hop scaling, hop count, placement top vs. interleaved, $\Delta = 16$ runs) | `cis6200_exp_CDE` | 12–36 |
-| Local layers: double, then add $r$ (Exp. G) | `cis6200_exp_GH` | 17, 24 |
+| Placement (local first, interleaved, global first; Appendix figure) | `cis6200_exp_CDE` cell 19 and `results_v5.csv` (local first, interleaved); `cis6200_placement_bottom` cells 9, 12 (global first); `figures/fig_placement.py` | — |
 | Local layers trained alone (e.g. 8L W8 reaches 12 hops) | `cis6200_local_capacity`; re-run in `cis6200_local_used` cell 12 | — |
 | Unseen-setup grid, seed 0 (k-hop) | `cis6200_rules_together` | — |
 | Unseen-setup grid, seeds 1–2 (k-hop and VT); Table 1 (exact 64% / 42% vs. 39% / 36%, avg. error) | `cis6200_grid_seeds` | 10–20, 44 |
@@ -25,12 +24,10 @@ Cell numbers count from 0 in the saved notebooks.
 | Per-layer probes, 8L W8 (Figure 6, "requiring more") | `cis6200_why_gap_heldout` (probes); `cis6200_grid_seeds` cell 31; `figures/fig_rphase.py` | — |
 | Probes on 5 more k-hop setups; VT probes | `cis6200_followups` | 8–13 |
 | Global layers beyond doubling: head ablation and attention heatmap (4-global-layer model) | `cis6200_followups` | 4–7, 20 |
-| Beyond doubling with local layers (2L W32 + 3G reaches 32 hops) | `cis6200_beyond_construction` | 10, 18 |
 | Ranking under a fixed budget, k-hop (same FLOPs, same depth) | `cis6200_iso_compute_v2` | 16–18 |
 | Ranking under a fixed budget, VT | `cis6200_iso_compute_v2` | 33–36 |
 | Figure 1 (budget figure) | `figures/fig_budget.py` (reads `results/iso_compute_v3.csv`, `results/iso_vt_K24_result.csv`) | — |
 | VT pick across 3 seeds; long-hop test for the untrainable VT pick | `cis6200_followups` | 14–17 |
-| Placement: global layers first | `cis6200_placement_bottom` | 9, 12; `figures/fig_placement.py` |
 | Hop length distributions | `figures/fig_hop_lengths.py` (same generators as the notebooks) | — |
 
 `notebooks/extra/` holds exploratory notebooks that are not used in the report.
