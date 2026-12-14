@@ -45,6 +45,24 @@ Cell numbers count from 0 in the saved notebooks.
 | Figure 6: hops known after each local layer | `figures/fig_rphase.py` | numbers copied from `cis6200_grid_seeds` cell 31 |
 Scripts that read CSVs look for them in Google Drive or the working folder.
 
+## Running the code on your device
+In case you want to run code on your device, please follow this instruction:
+```bash
+git clone https://github.com/JasonDai1219/CIS_6200_Project.git
+cd CIS_6200_Project
+pip install -r requirements.txt
+python tests/test_framework.py
+python scripts/predict.py --k 24 --delta 4 --W 8 --L 8
+python scripts/predict.py --grid
+python scripts/budget.py --task khop --budget flops
+python scripts/train_one.py --task khop --K 24 --delta 4 --L 8 --W 8 --g 2
+python scripts/find_g.py --task khop --K 24 --delta 4 --L 8 --W 8
+python scripts/heldout.py --task khop --seeds 0 1 2
+python scripts/heldout.py --task vt --seeds 0 1 2
+python scripts/budget.py --task khop --budget flops --train
+python scripts/budget.py --task vt --budget depth --train
+```
+
 ## Requirements
 
 Python 3.10+, `torch`, `numpy`, `pandas`, `matplotlib` (see `requirements.txt`). The notebooks expect Google Colab and Google Drive.
